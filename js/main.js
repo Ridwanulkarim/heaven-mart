@@ -4,6 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', function() {
   console.log('Heaven Furniture Mart Luxury Studio Loaded.');
+  initEstimator();
 });
 
 /* 1. Mobile Navigation Toggle */
@@ -13,17 +14,17 @@ function toggleMobileNav() {
   
   if (drawer.style.display === 'block') {
     drawer.style.display = 'none';
-    toggleBtn.classList.remove('active');
+    if (toggleBtn) toggleBtn.classList.remove('active');
   } else {
     drawer.style.display = 'block';
-    toggleBtn.classList.add('active');
+    if (toggleBtn) toggleBtn.classList.add('active');
   }
 }
 
 function closeMobileNav() {
   const drawer = document.getElementById('mobileNavDrawer');
   const toggleBtn = document.getElementById('mobileNavToggle');
-  drawer.style.display = 'none';
+  if (drawer) drawer.style.display = 'none';
   if (toggleBtn) toggleBtn.classList.remove('active');
 }
 
@@ -34,12 +35,10 @@ if (toggleBtn) {
 
 /* 2. Collection Category Filter Tabs */
 function switchCategory(category, element) {
-  // Update Tab Button Active States
   const tabs = document.querySelectorAll('.category-tabs .tab-btn');
   tabs.forEach(tab => tab.classList.remove('active'));
   if (element) element.classList.add('active');
 
-  // Filter Product Cards
   const cards = document.querySelectorAll('.product-card');
   cards.forEach(card => {
     if (category === 'all') {
@@ -94,21 +93,19 @@ function closeConsultationModalOnBackdrop(event) {
 function handleConsultationSubmit(event) {
   event.preventDefault();
 
-  const name = document.getElementById('clientName').value;
-  const phone = document.getElementById('clientPhone').value;
-  const email = document.getElementById('clientEmail').value || 'Not provided';
-  const category = document.getElementById('furnitureCategory').value;
-  const material = document.getElementById('preferredMaterial').value;
-  const details = document.getElementById('projectDetails').value || 'No specific details added.';
+  const name = document.getElementById('clientName') ? document.getElementById('clientName').value : 'Client';
+  const phone = document.getElementById('clientPhone') ? document.getElementById('clientPhone').value : 'Not provided';
+  const email = document.getElementById('clientEmail') ? document.getElementById('clientEmail').value : 'Not provided';
+  const category = document.getElementById('furnitureCategory') ? document.getElementById('furnitureCategory').value : 'Custom Request';
+  const material = document.getElementById('preferredMaterial') ? document.getElementById('preferredMaterial').value : 'Burmese Teak';
+  const details = document.getElementById('projectDetails') ? document.getElementById('projectDetails').value : 'No specific details added.';
 
-  // Show Success UI State
   const form = document.getElementById('consultationForm');
   const successState = document.getElementById('modalSuccessState');
   
   if (form) form.style.display = 'none';
   if (successState) successState.classList.add('active');
 
-  // Format WhatsApp Message
   const whatsappMessage = `*New Bespoke Consultation Request*%0A%0A` +
     `*Client Name:* ${encodeURIComponent(name)}%0A` +
     `*Phone:* ${encodeURIComponent(phone)}%0A` +
@@ -119,10 +116,56 @@ function handleConsultationSubmit(event) {
 
   const whatsappURL = `https://wa.me/8801960481983?text=${whatsappMessage}`;
 
-  // Redirect to WhatsApp after brief delay
   setTimeout(function() {
     window.open(whatsappURL, '_blank');
   }, 1200);
+}
+
+/* 5. Interactive Bespoke Price & Timeline Estimator Widget */
+function initEstimator() {
+  const estType = document.getElementById('estType');
+  const estTimber = document.getElementById('estTimber');
+  const estUpholstery = document.getElementById('estUpholstery');
+  const estDisplayPrice = document.getElementById('estDisplayPrice');
+  const estDisplayDays = document.getElementById('estDisplayDays');
+
+  if (!estType || !estTimber || !estDisplayPrice) return;
+
+  function calculateEstimate() {
+    const basePrice = parseInt(estType.value) || 120000;
+    const timberMultiplier = parseFloat(estTimber.value) || 1.0;
+    const upholsteryAdd = parseInt(estUpholstery ? estUpholstery.value : 0) || 0;
+
+    const totalPriceMin = Math.round((basePrice * timberMultiplier) + upholsteryAdd);
+    const totalPriceMax = Math.round(totalPriceMin * 1.18);
+
+    estDisplayPrice.innerText = `৳ ${totalPriceMin.toLocaleString()} - ৳ ${totalPriceMax.toLocaleString()}`;
+    
+    // Estimate delivery timeline
+    let days = "14 – 21 Days";
+    if (timberMultiplier > 1.2) days = "18 – 25 Days";
+    if (estDisplayDays) estDisplayDays.innerText = days;
+  }
+
+  estType.addEventListener('change', calculateEstimate);
+  estTimber.addEventListener('change', calculateEstimate);
+  if (estUpholstery) estUpholstery.addEventListener('change', calculateEstimate);
+
+  calculateEstimate();
+}
+
+function sendEstimateToWhatsApp() {
+  const typeText = document.getElementById('estType') ? document.getElementById('estType').options[document.getElementById('estType').selectedIndex].text : 'Custom Furniture';
+  const timberText = document.getElementById('estTimber') ? document.getElementById('estTimber').options[document.getElementById('estTimber').selectedIndex].text : 'Burmese Teak';
+  const priceText = document.getElementById('estDisplayPrice') ? document.getElementById('estDisplayPrice').innerText : '৳ 120,000+';
+
+  const msg = `*Heaven Furniture Studio — Custom Price Estimate Request*%0A%0A` +
+    `*Selected Item:* ${encodeURIComponent(typeText)}%0A` +
+    `*Selected Timber:* ${encodeURIComponent(timberText)}%0A` +
+    `*Estimated Budget:* ${encodeURIComponent(priceText)}%0A%0A` +
+    `Hello Heaven Furniture Mart, I generated this estimate on your website and would like to confirm customization options!`;
+
+  window.open(`https://wa.me/8801960481983?text=${msg}`, '_blank');
 }
 
 // ESC Key Listener to Close Modal

@@ -125,6 +125,59 @@
           </div>
         </div>
 
+        <!-- INTERACTIVE BESPOKE TIMBER & PRICE ESTIMATOR CALCULATOR -->
+        <div class="estimator-widget-card" style="background: var(--bg-dark-card); color: var(--text-light); border-radius: var(--radius-lg); padding: 3rem 2rem; margin-top: 3.5rem; border: 1px solid var(--border-gold); box-shadow: var(--shadow-lg);">
+          <div class="text-center" style="max-width: 650px; margin: 0 auto 2.5rem auto;">
+            <span class="section-tag gold-tag">INTERACTIVE STUDIO TOOL</span>
+            <h2 style="font-family: var(--font-serif); font-size: 2.35rem; color: var(--text-light); margin-top: 0.35rem;">Bespoke Furniture Budget & Timber Estimator</h2>
+            <p style="color: var(--text-light-muted); font-size: 0.95rem; margin-top: 0.5rem;">Select your furniture category, wood species, and upholstery preference for an instant production estimate.</p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; align-items: flex-end;">
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--accent-gold); margin-bottom: 0.5rem;">1. Furniture Category</label>
+              <select id="estType" style="width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-gold); background: #1c2b2c; color: #ffffff; font-size: 0.9rem;">
+                <option value="145000">Royal Gold Carved Living Suite (L-Sectional / 3+2+1)</option>
+                <option value="125000">Heritage Teak Living Suite (3+2+1)</option>
+                <option value="110000">Majesty Emerald Velvet King Bed Suite</option>
+                <option value="160000">Royal Gold & Marble 8-Seater Dining Set</option>
+                <option value="135000">Executive Boardroom Conference Suite</option>
+                <option value="350000">Whole Home Bespoke Apartment Package</option>
+              </select>
+            </div>
+
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--accent-gold); margin-bottom: 0.5rem;">2. Hardwood Timber Selection</label>
+              <select id="estTimber" style="width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-gold); background: #1c2b2c; color: #ffffff; font-size: 0.9rem;">
+                <option value="1.25">Seasoned Burmese Teak (Premium Grade)</option>
+                <option value="1.0">Chittagong Treated Mahogany</option>
+                <option value="1.35">Italian Calacatta Marble & Teak Base</option>
+              </select>
+            </div>
+
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--accent-gold); margin-bottom: 0.5rem;">3. Upholstery / Finish Tier</label>
+              <select id="estUpholstery" style="width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-gold); background: #1c2b2c; color: #ffffff; font-size: 0.9rem;">
+                <option value="15000">Royal Blue & Emerald Damask Velvet (+ ৳15,000)</option>
+                <option value="25000">Italian Top-Grain Leather (+ ৳25,000)</option>
+                <option value="0">Premium Linen Suede (Standard)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- ESTIMATOR RESULT DISPLAY -->
+          <div style="background: rgba(201, 162, 39, 0.1); border: 1px dashed var(--accent-gold); border-radius: var(--radius-md); padding: 1.5rem; margin-top: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+            <div>
+              <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-gold); font-weight: 700;">ESTIMATED INVESTMENT RANGE</span>
+              <div id="estDisplayPrice" style="font-family: var(--font-serif); font-size: 2.2rem; font-weight: 700; color: #ffffff; margin-top: 0.25rem;">৳ 180,000 - ৳ 212,000</div>
+              <span style="font-size: 0.8rem; color: var(--text-light-muted);">Estimated Completion: <strong id="estDisplayDays" style="color: var(--accent-gold);">14 – 21 Days</strong> (White-Glove Setup Included)</span>
+            </div>
+            <button type="button" class="btn-gold-filled" onclick="sendEstimateToWhatsApp()" style="padding: 0.9rem 1.6rem; font-size: 0.9rem;">
+              💬 Send Custom Estimate to WhatsApp
+            </button>
+          </div>
+        </div>
+
         <!-- MATERIAL SWATCH SHOWCASE -->
         <div class="materials-showcase" style="margin-top: 3.5rem;">
           <div class="materials-intro">
