@@ -147,12 +147,14 @@ button, input, select, textarea {
   align-items: center;
   justify-content: space-between;
   height: 80px;
+  gap: 2rem;
 }
 
 .brand-logo {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex-shrink: 0;
 }
 
 .logo-mark {
@@ -199,7 +201,8 @@ button, input, select, textarea {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.75rem;
+  margin-right: 1.5rem;
 }
 
 .nav-link {
@@ -209,6 +212,7 @@ button, input, select, textarea {
   letter-spacing: 0.02em;
   position: relative;
   padding: 0.25rem 0;
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -234,6 +238,8 @@ button, input, select, textarea {
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-shrink: 0;
+  margin-left: 0.5rem;
 }
 
 /* BUTTONS */
@@ -1603,6 +1609,27 @@ button, input, select, textarea {
 }
 
 /* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1200px) {
+  .desktop-nav {
+    gap: 1rem;
+    margin-right: 0.75rem;
+  }
+  .nav-link {
+    font-size: 0.825rem;
+  }
+  .header-actions {
+    gap: 0.6rem;
+  }
+  .btn-whatsapp-sm {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.775rem;
+  }
+  .btn-primary {
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 3.2rem;
