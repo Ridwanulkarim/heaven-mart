@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Furniture Collections & Catalog - Heaven Furniture Mart. Browse bespoke living room, bedroom, dining room, and executive office furniture suites.">
+  <title>Bespoke Collections Catalog | Heaven Furniture Mart</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <span>📍 Visit Our Flagship Showroom: Opposite of RAK Ceramics, Agrabad Access Road, Chattogram</span>
+      <div class="announcement-right">
+        <a href="tel:+8801960481983" class="announcement-link">📞 +880 1960-481983</a>
+        <span class="divider">•</span>
+        <a href="mailto:heavenfurnituremart@gmail.com" class="announcement-link">✉️ heavenfurnituremart@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="main-header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Heaven Furniture Mart Homepage">
+        <div class="logo-mark">H</div>
+        <div class="logo-text-block">
+          <span class="logo-title">HEAVEN</span>
+          <span class="logo-subtitle">FURNITURE MART</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">Our Philosophy</a>
+        <a href="bespoke.html" class="nav-link">Bespoke Studio</a>
+        <a href="collections.html" class="nav-link active">Collections</a>
+        <a href="showroom.html" class="nav-link">Showroom</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/8801960481983?text=Hello%20Heaven%20Furniture%20Mart,%20I%20would%20like%20to%20inquire%20about%20custom%20furniture." target="_blank" rel="noopener" class="btn-whatsapp-sm">
+          WhatsApp Us
+        </a>
+        <button type="button" class="btn-primary" onclick="openConsultationModal()">Book Consultation</button>
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Mobile Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-link" onclick="closeMobileNav()">Home</a>
+        <a href="about.html" class="mobile-link" onclick="closeMobileNav()">Our Philosophy</a>
+        <a href="bespoke.html" class="mobile-link" onclick="closeMobileNav()">Bespoke Studio</a>
+        <a href="collections.html" class="mobile-link" onclick="closeMobileNav()">Collections</a>
+        <a href="showroom.html" class="mobile-link" onclick="closeMobileNav()">Showroom</a>
+        <a href="contact.html" class="mobile-link" onclick="closeMobileNav()">Contact Us</a>
+        <div class="mobile-drawer-cta">
+          <button type="button" class="btn-primary btn-full" onclick="closeMobileNav(); openConsultationModal();">Book Free Consultation</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER -->
+    <section class="page-hero-banner" style="background: linear-gradient(135deg, rgba(28, 43, 44, 0.92), rgba(35, 52, 53, 0.88)), url('assets/images/heaven_royal_blue_sofa.jpg') center/cover no-repeat; padding: 5rem 0; color: #f4f1ea;">
+      <div class="container text-center">
+        <span class="section-tag gold-tag">AUTHENTIC CREATIONS</span>
+        <h1 class="hero-title" style="font-size: 3.5rem; margin-top: 0.5rem;">Signature Studio Collections</h1>
+        <p class="hero-subtitle" style="margin: 1rem auto 0 auto; max-width: 700px;">
+          Explore our real studio creations. Every single design can be customized in length, timber finish, fabric upholstery, and seating cushion firmness.
+        </p>
+      </div>
+    </section>
+
+    <!-- FULL CATALOG SECTION -->
+    <section class="section collections-section">
+      <div class="container">
+        <!-- Category Tabs -->
+        <div class="category-tabs" role="tablist">
+          <button type="button" class="tab-btn active" onclick="switchCategory('living', this)" role="tab">Living Room</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('bedroom', this)" role="tab">Bedroom</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('dining', this)" role="tab">Dining Room</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('office', this)" role="tab">Office & Study</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('custom', this)" role="tab">Bespoke Custom</button>
+        </div>
+
+        <!-- Collection Cards Grid -->
+        <div class="collection-grid" id="collectionGrid">
+          
+          <!-- Living Room Group 1: Authentic Heaven Royal Blue & Gold Sofa -->
+          <div class="product-card category-item living">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_blue_sofa.jpg" alt="Heaven Furniture Royal Gold & Royal Blue Upholstered Carved Sofa" class="product-img">
+              <span class="product-badge">Crafted for Luxury Living</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Living Room • Authentic Creation</span>
+              <h3 class="product-name">The Royal Gold & Damask Velvet Suite</h3>
+              <p class="product-desc">Masterfully carved solid timber frame with antique gold gilt finish, paired with rich royal blue damask floral upholstery and hand-tufted cushions.</p>
+              <div class="product-footer">
+                <span class="product-specs">Timber: Carved Teak • Gold & Blue Velvet</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Royal Gold & Damask Velvet Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Living Room Group 2: Authentic Heaven Classic Teak Sofa Set -->
+          <div class="product-card category-item living">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_classic_teak_sofa.jpg" alt="Heaven Furniture Classic Teak & Cream Upholstered Living Room Suite" class="product-img">
+              <span class="product-badge">Crafted with Care & Passion</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Living Room • Authentic Creation</span>
+              <h3 class="product-name">The Agrabad Heritage Teak Sofa Set</h3>
+              <p class="product-desc">Deep plush cream seating set with hand-carved mahogany & Burmese teak exposed woodwork, accompanied by carved lattice & marble coffee tables.</p>
+              <div class="product-footer">
+                <span class="product-specs">Timber: Burmese Teak • Italian Marble Table</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Agrabad Heritage Teak Sofa Set')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bedroom Group: Authentic Heaven Emerald Green Velvet Bed -->
+          <div class="product-card category-item bedroom hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_emerald_green_bed.jpg" alt="Heaven Furniture Emerald Green Velvet & Teak King Bed" class="product-img">
+              <span class="product-badge">Crafted for Majesty Glame</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Bedroom Suite • Authentic Creation</span>
+              <h3 class="product-name">The Majesty Emerald Velvet King Bed</h3>
+              <p class="product-desc">Commanding vertical-channel tufted headboard in deep emerald velvet with solid teak wood framing and diamond-quilted footboard detailing.</p>
+              <div class="product-footer">
+                <span class="product-specs">King / Queen • Hydraulic Storage Option</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Majesty Emerald Velvet King Bed')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dining Group: Authentic Heaven Royal Carved Marble & Gold Dining Set -->
+          <div class="product-card category-item dining hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_dining_set.jpg" alt="Heaven Furniture Royal Carved Gold & Marble Dining Table Set" class="product-img">
+              <span class="product-badge">Crafted for Luxury Living</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Dining Room • Authentic Creation</span>
+              <h3 class="product-name">The Royal Gold & Marble 8-Seater Dining Suite</h3>
+              <p class="product-desc">Hand-carved gold gilt mahogany frame with polished cream marble tabletop, accompanied by plush floral-embroidered oval-back dining chairs.</p>
+              <div class="product-footer">
+                <span class="product-specs">8 / 10 Seater • Carved Gold & Polished Marble</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Royal Gold & Marble Dining Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Office & Study Group: Authentic Heaven Conference Room Workstation -->
+          <div class="product-card category-item office hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_conference_room.jpg" alt="Heaven Furniture Executive Conference Table & Chairs" class="product-img">
+              <span class="product-badge">Executive Suite</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Office & Executive Workstation</span>
+              <h3 class="product-name">Executive Conference & Boardroom Suite</h3>
+              <p class="product-desc">Custom-length solid wood conference table with integrated power routing, paired with ergonomic executive leather seating for corporate offices.</p>
+              <div class="product-footer">
+                <span class="product-specs">Custom Lengths • Integrated Wire Management</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Executive Conference Boardroom Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bespoke Custom Group -->
+          <div class="product-card category-item custom hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_dining_set.jpg" alt="Full Interior Bespoke Styling Project" class="product-img">
+              <span class="product-badge">Whole Home Styling</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Whole Home Bespoke</span>
+              <h3 class="product-name">Comprehensive Home Interior Package</h3>
+              <p class="product-desc">Complete architectural interior woodwork, custom wall paneling, built-in cabinetry, and tailored loose furniture for luxury apartments and villas.</p>
+              <div class="product-footer">
+                <span class="product-specs">Full Design + Fabrication + Setup</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Whole Home Interior Package')">Request Consultation →</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-mark">H</div>
+            <div class="logo-text-block">
+              <span class="logo-title light-text">HEAVEN</span>
+              <span class="logo-subtitle">FURNITURE MART</span>
+            </div>
+          </a>
+          <p class="footer-tagline">
+            Chattogram's premier studio for bespoke, handcrafted luxury furniture & interior styling.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Philosophy</a></li>
+            <li><a href="bespoke.html">Bespoke Creation Process</a></li>
+            <li><a href="collections.html">Furniture Collections</a></li>
+            <li><a href="showroom.html">Agrabad Showroom</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h4>Connect With Us</h4>
+          <div class="social-links-grid">
+            <a href="https://www.facebook.com/HeavenFurnitureMart" target="_blank" class="social-btn">Facebook ↗</a>
+            <a href="https://www.instagram.com/heaven_furniture_ltd" target="_blank" class="social-btn">Instagram ↗</a>
+            <a href="https://www.youtube.com/@HeavenFurnitureMart" target="_blank" class="social-btn">YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Heaven Furniture Mart. All rights reserved. Founded by Managing Director Abul Kalam Bhuiyan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
