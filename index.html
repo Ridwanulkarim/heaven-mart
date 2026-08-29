@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Heaven Furniture Mart - Chattogram's Premier Bespoke Furniture & Interior Styling Studio. Designed. Crafted. Customized. Visit our Agrabad Showroom opposite RAK Ceramics today.">
+  <title>Heaven Furniture Mart | Luxury & Bespoke Furniture Studio Chattogram</title>
+  
+  <!-- Google Fonts: Cormorant Garamond (Serif Header) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <span>📍 Visit Our Flagship Showroom: Opposite of RAK Ceramics, Agrabad Access Road, Chattogram</span>
+      <div class="announcement-right">
+        <a href="tel:+8801960481983" class="announcement-link">📞 +880 1960-481983</a>
+        <span class="divider">•</span>
+        <a href="mailto:heavenfurnituremart@gmail.com" class="announcement-link">✉️ heavenfurnituremart@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="main-header" id="header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#" class="brand-logo" aria-label="Heaven Furniture Mart Homepage">
+        <div class="logo-mark">H</div>
+        <div class="logo-text-block">
+          <span class="logo-title">HEAVEN</span>
+          <span class="logo-subtitle">FURNITURE MART</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">Our Philosophy</a>
+        <a href="#bespoke" class="nav-link">Bespoke Studio</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#why-us" class="nav-link">Why Choose Us</a>
+        <a href="#milestones" class="nav-link">Milestones</a>
+        <a href="#showroom" class="nav-link">Showroom</a>
+      </nav>
+
+      <!-- Header CTAs -->
+      <div class="header-actions">
+        <a href="https://wa.me/8801960481983?text=Hello%20Heaven%20Furniture%20Mart,%20I%20would%20like%20to%20inquire%20about%20custom%20furniture." target="_blank" rel="noopener" class="btn-whatsapp-sm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          WhatsApp Us
+        </a>
+        <button type="button" class="btn-primary" onclick="openConsultationModal()">Book Consultation</button>
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Mobile Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <nav class="mobile-nav-links">
+        <a href="#about" class="mobile-link" onclick="closeMobileNav()">Our Philosophy</a>
+        <a href="#bespoke" class="mobile-link" onclick="closeMobileNav()">Bespoke Studio</a>
+        <a href="#collections" class="mobile-link" onclick="closeMobileNav()">Collections</a>
+        <a href="#why-us" class="mobile-link" onclick="closeMobileNav()">Why Choose Us</a>
+        <a href="#milestones" class="mobile-link" onclick="closeMobileNav()">Milestones</a>
+        <a href="#showroom" class="mobile-link" onclick="closeMobileNav()">Showroom</a>
+        <div class="mobile-drawer-cta">
+          <button type="button" class="btn-primary btn-full" onclick="closeMobileNav(); openConsultationModal();">Book Free Consultation</button>
+          <a href="https://wa.me/8801960481983" target="_blank" class="btn-whatsapp-outline btn-full">Chat on WhatsApp</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span> Chattogram's Leading Bespoke Interior Studio
+          </div>
+          <h1 class="hero-title">
+            Designed. Crafted.<br>
+            <span class="italic-serif text-gold">Customized Around You.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Every home has a story; every space deserves furniture tailored to its precise dimensions, materials, and lifestyle. Step out of the off-the-shelf catalog and into a studio that builds around what you actually want.
+          </p>
+          <div class="hero-ctas">
+            <button type="button" class="btn-gold-filled" onclick="openConsultationModal()">
+              Request a Bespoke Quote
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#collections" class="btn-ivory-outline">Explore Real Collections</a>
+          </div>
+          <div class="hero-trust-badges">
+            <div class="trust-badge-item">
+              <span class="trust-badge-number">500+</span>
+              <span class="trust-badge-text">Bespoke Homes Designed</span>
+            </div>
+            <div class="trust-badge-line"></div>
+            <div class="trust-badge-item">
+              <span class="trust-badge-number">100%</span>
+              <span class="trust-badge-text">Custom Built Furniture</span>
+            </div>
+            <div class="trust-badge-line"></div>
+            <div class="trust-badge-item">
+              <span class="trust-badge-number">Agrabad</span>
+              <span class="trust-badge-text">Physical Showroom Studio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND INTRO / PHILOSOPHY -->
+    <section class="section philosophy-section" id="about">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-text-col">
+            <span class="section-tag">THE HEAVEN PHILOSOPHY</span>
+            <h2 class="section-heading">
+              More than function — a reflection of <span class="italic-serif text-accent">your lifestyle & taste.</span>
+            </h2>
+            <div class="philosophy-lead">
+              Heaven Furniture Mart is one of Chattogram's leading bespoke furniture brands. We design and craft custom furniture — sofas, beds, dining sets, executive office pieces — built around what a customer actually wants, not pulled off a mass-production shelf.
+            </div>
+            <p class="philosophy-p">
+              When you step into our Agrabad studio, you are not browsing an inventory list. You are collaborating with skilled interior designers and master craftsmen who take your measurements, select your preferred teak and hardwoods, handpick luxury upholstery fabrics, and create timeless functional art for your home.
+            </p>
+            
+            <div class="philosophy-highlights">
+              <div class="highlight-box">
+                <div class="highlight-icon">✍️</div>
+                <div class="highlight-content">
+                  <h4>Custom Dimensions</h4>
+                  <p>Built to fit your exact wall measurements, alcoves, and room proportions.</p>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <div class="highlight-icon">🪵</div>
+                <div class="highlight-content">
+                  <h4>Seasoned Hardwoods</h4>
+                  <p>Hand-selected premium Burmese teak, mahogany, and treated natural wood.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="philosophy-media-col">
+            <div class="studio-image-card">
+              <!-- Authentic Heaven Furniture Image: Classic Teak Sofa Set -->
+              <img src="assets/images/heaven_classic_teak_sofa.jpg" alt="Heaven Furniture Craftsmanship - Classic Teak Living Room Suite" class="studio-img">
+              <div class="studio-badge-overlay">
+                <span class="badge-year">Crafted with Care & Passion</span>
+                <span class="badge-title">Agrabad Access Road Studio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BESPOKE CUSTOM HIGHLIGHT (The #1 Differentiator) -->
+    <section class="section bespoke-section" id="bespoke">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag gold-tag">OUR #1 DIFFERENTIATOR</span>
+          <h2 class="section-heading light-heading">
+            The Bespoke Creation <span class="italic-serif text-gold">Process</span>
+          </h2>
+          <p class="section-subheading light-sub">
+            How we take your raw room dimensions and turn them into heirloom-quality, custom-crafted furniture.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <!-- Step 1 -->
+          <div class="process-card">
+            <div class="process-number">01</div>
+            <h3 class="process-title">Free Space Consultation</h3>
+            <p class="process-desc">
+              Meet our interior consultants at our Agrabad showroom (opposite RAK Ceramics) or invite us to measure your room layout. We discuss your aesthetic preference, utility needs, and color palette.
+            </p>
+            <span class="process-tag">In-Person or Virtual</span>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-card">
+            <div class="process-number">02</div>
+            <h3 class="process-title">3D Concept & Material Selection</h3>
+            <p class="process-desc">
+              Choose from seasoned Burmese teak, mahogany, Italian marble, and luxury stain finishes. We craft 3D spatial visualizations to ensure perfect proportion before production starts.
+            </p>
+            <span class="process-tag">Swatches & 3D Render</span>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-card">
+            <div class="process-number">03</div>
+            <h3 class="process-title">In-House Master Crafting</h3>
+            <p class="process-desc">
+              Our skilled artisans and woodcrafters hand-carve, join, and upholstery-tailor your furniture piece in our Chattogram workshops using traditional joinery and modern precision.
+            </p>
+            <span class="process-tag">Skilled Artisan Joinery</span>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-card">
+            <div class="process-number">04</div>
+            <h3 class="process-title">White-Glove Installation</h3>
+            <p class="process-desc">
+              We deliver, assemble, and position your bespoke furniture into your home with zero hassle. Fully backed by our structural guarantee and lifetime maintenance support.
+            </p>
+            <span class="process-tag">Delivery & Setup Included</span>
+          </div>
+        </div>
+
+        <!-- Material Swatch Preview -->
+        <div class="materials-showcase">
+          <div class="materials-intro">
+            <h3>Handpicked Luxury Materials</h3>
+            <p>Select your base timber, upholstery fabric, and accent hardware during design consultation.</p>
+          </div>
+          <div class="material-swatch-list">
+            <div class="material-swatch-item">
+              <span class="swatch-color" style="background: #4a3b32;"></span>
+              <span class="swatch-label">Seasoned Teak Wood</span>
+            </div>
+            <div class="material-swatch-item">
+              <span class="swatch-color" style="background: #2b201a;"></span>
+              <span class="swatch-label">Rich Mahogany</span>
+            </div>
+            <div class="material-swatch-item">
+              <span class="swatch-color" style="background: #e4dcd0;"></span>
+              <span class="swatch-label">Italian Calacatta Marble</span>
+            </div>
+            <div class="material-swatch-item">
+              <span class="swatch-color" style="background: #c9a227;"></span>
+              <span class="swatch-label">Brushed Antique Brass</span>
+            </div>
+            <div class="material-swatch-item">
+              <span class="swatch-color" style="background: #233435;"></span>
+              <span class="swatch-label">Royal Blue & Emerald Velvet</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bespoke-cta-banner">
+          <div class="banner-text">
+            <h3>Have a specific room size or design photo in mind?</h3>
+            <p>Share your blueprint or reference photos with our master designers on WhatsApp for an instant estimate.</p>
+          </div>
+          <a href="https://wa.me/8801960481983?text=Hi%20Heaven%20Furniture,%20I%20have%20a%20custom%20design%20reference%20photo%20to%20share." target="_blank" class="btn-whatsapp-lg">
+            📱 Send Custom Reference Photo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS SNAPSHOT (FEATURING REAL HEAVEN FURNITURE PHOTOS) -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">AUTHENTIC STUDIO SNAPSHOT</span>
+            <h2 class="section-heading">Designed & Crafted for Every Room</h2>
+          </div>
+          <p class="section-subheading">
+            Featuring authentic Heaven Furniture Mart studio creations. Every piece can be tailored in wood finish, dimensions, and upholstery texture.
+          </p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs" role="tablist">
+          <button type="button" class="tab-btn active" onclick="switchCategory('living', this)" role="tab">Living Room</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('bedroom', this)" role="tab">Bedroom</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('dining', this)" role="tab">Dining Room</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('office', this)" role="tab">Office & Study</button>
+          <button type="button" class="tab-btn" onclick="switchCategory('custom', this)" role="tab">Bespoke Custom</button>
+        </div>
+
+        <!-- Collection Cards Grid -->
+        <div class="collection-grid" id="collectionGrid">
+          
+          <!-- Living Room Group 1: Authentic Heaven Royal Blue & Gold Sofa -->
+          <div class="product-card category-item living">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_blue_sofa.jpg" alt="Heaven Furniture Royal Gold & Royal Blue Upholstered Carved Sofa" class="product-img">
+              <span class="product-badge">Crafted for Luxury Living</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Living Room • Authentic Creation</span>
+              <h3 class="product-name">The Royal Gold & Damask Velvet Suite</h3>
+              <p class="product-desc">Masterfully carved solid timber frame with antique gold gilt finish, paired with rich royal blue damask floral upholstery and hand-tufted cushions.</p>
+              <div class="product-footer">
+                <span class="product-specs">Timber: Carved Teak • Gold & Blue Velvet</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Royal Gold & Damask Velvet Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Living Room Group 2: Authentic Heaven Classic Teak Sofa Set -->
+          <div class="product-card category-item living">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_classic_teak_sofa.jpg" alt="Heaven Furniture Classic Teak & Cream Upholstered Living Room Suite" class="product-img">
+              <span class="product-badge">Crafted with Care & Passion</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Living Room • Authentic Creation</span>
+              <h3 class="product-name">The Agrabad Heritage Teak Sofa Set</h3>
+              <p class="product-desc">Deep plush cream seating set with hand-carved mahogany & Burmese teak exposed woodwork, accompanied by carved lattice & marble coffee tables.</p>
+              <div class="product-footer">
+                <span class="product-specs">Timber: Burmese Teak • Italian Marble Table</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Agrabad Heritage Teak Sofa Set')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bedroom Group: Authentic Heaven Emerald Green Velvet Bed -->
+          <div class="product-card category-item bedroom hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_emerald_green_bed.jpg" alt="Heaven Furniture Emerald Green Velvet & Teak King Bed" class="product-img">
+              <span class="product-badge">Crafted for Majesty Glame</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Bedroom Suite • Authentic Creation</span>
+              <h3 class="product-name">The Majesty Emerald Velvet King Bed</h3>
+              <p class="product-desc">Commanding vertical-channel tufted headboard in deep emerald velvet with solid teak wood framing and diamond-quilted footboard detailing.</p>
+              <div class="product-footer">
+                <span class="product-specs">King / Queen • Hydraulic Storage Option</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Majesty Emerald Velvet King Bed')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dining Group: Authentic Heaven Royal Carved Marble & Gold Dining Set -->
+          <div class="product-card category-item dining hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_dining_set.jpg" alt="Heaven Furniture Royal Carved Gold & Marble Dining Table Set" class="product-img">
+              <span class="product-badge">Crafted for Luxury Living</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Dining Room • Authentic Creation</span>
+              <h3 class="product-name">The Royal Gold & Marble 8-Seater Dining Suite</h3>
+              <p class="product-desc">Hand-carved gold gilt mahogany frame with polished cream marble tabletop, accompanied by plush floral-embroidered oval-back dining chairs.</p>
+              <div class="product-footer">
+                <span class="product-specs">8 / 10 Seater • Carved Gold & Polished Marble</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Royal Gold & Marble Dining Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Office & Study Group: Authentic Heaven Conference Room Workstation -->
+          <div class="product-card category-item office hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_conference_room.jpg" alt="Heaven Furniture Executive Conference Table & Chairs" class="product-img">
+              <span class="product-badge">Executive Suite</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Office & Executive Workstation</span>
+              <h3 class="product-name">Executive Conference & Boardroom Suite</h3>
+              <p class="product-desc">Custom-length solid wood conference table with integrated power routing, paired with ergonomic executive leather seating for corporate offices.</p>
+              <div class="product-footer">
+                <span class="product-specs">Custom Lengths • Integrated Wire Management</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Executive Conference Boardroom Suite')">Customize This Piece →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bespoke Custom Group -->
+          <div class="product-card category-item custom hidden-init">
+            <div class="product-img-wrapper">
+              <img src="assets/images/heaven_royal_dining_set.jpg" alt="Full Interior Bespoke Styling Project" class="product-img">
+              <span class="product-badge">Whole Home Styling</span>
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Whole Home Bespoke</span>
+              <h3 class="product-name">Comprehensive Home Interior Package</h3>
+              <p class="product-desc">Complete architectural interior woodwork, custom wall paneling, built-in cabinetry, and tailored loose furniture for luxury apartments and villas.</p>
+              <div class="product-footer">
+                <span class="product-specs">Full Design + Fabrication + Setup</span>
+                <button type="button" class="btn-text-gold" onclick="openConsultationModal('Whole Home Interior Package')">Request Consultation →</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="collections-action">
+          <p>Looking for a complete digital catalog or custom design consultation?</p>
+          <button type="button" class="btn-primary" onclick="openConsultationModal()">Book a Free Design Consultation</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST POINTS / WHY CUSTOMERS CHOOSE US -->
+    <section class="section why-us-section" id="why-us">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">UNCOMPROMISING QUALITY</span>
+          <h2 class="section-heading">Why Chattogram Homeowners Trust Heaven</h2>
+          <p class="section-subheading">
+            Built on integrity, craftsmanship, and personalized interior service since 2020.
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">📐</div>
+            <h3 class="trust-title">Free Design Consultation</h3>
+            <p class="trust-desc">Our experienced interior consultants guide your space planning, material selections, and budget allocation at zero cost.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">✨</div>
+            <h3 class="trust-title">100% Fully Bespoke</h3>
+            <p class="trust-desc">We never force mass-market factory molds. Every piece is built to your exact wall length, depth, finish, and seating cushion firmness.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">🪵</div>
+            <h3 class="trust-title">Seasoned Hardwood & Artisans</h3>
+            <p class="trust-desc">We craft exclusively with seasoned Burmese teak, mahogany, and premium hardware, constructed by our in-house master carpenters.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">🏬</div>
+            <h3 class="trust-title">Large Agrabad Showroom</h3>
+            <p class="trust-desc">Experience our finishes, sit on our sectionals, and touch raw material samples at our studio (Opposite RAK Ceramics, Agrabad Access Road).</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">🚚</div>
+            <h3 class="trust-title">Delivery & Setup Included</h3>
+            <p class="trust-desc">White-glove delivery, expert assembly, and clean installation handled directly by our trained setup technicians anywhere in Chattogram.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon">💳</div>
+            <h3 class="trust-title">Easy Payment Terms</h3>
+            <p class="trust-desc">Flexible installment structures, stage-wise project deposits, and multiple digital payment options for seamless home furnishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF SECTION & MD STATEMENT -->
+    <section class="section proof-section">
+      <div class="container">
+        <div class="proof-card">
+          <div class="proof-quote-icon">“</div>
+          <blockquote class="md-quote">
+            "At Heaven Furniture Mart, we believe furniture is more than just function; it is a reflection of lifestyle, taste, and comfort. Every piece we create is designed to bring lasting elegance into the homes of our clients."
+          </blockquote>
+          <div class="md-profile">
+            <div class="md-details">
+              <h4 class="md-name">Abul Kalam Bhuiyan</h4>
+              <span class="md-title">Managing Director & Founder, Heaven Furniture Mart</span>
+              <span class="md-badge">Agrabad, Chattogram</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MILESTONES & TIMELINE TOUCH -->
+    <section class="section milestones-section" id="milestones">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag gold-tag">OUR JOURNEY & RECOGNITION</span>
+          <h2 class="section-heading light-heading">Milestones of Trust & Growth</h2>
+          <p class="section-subheading light-sub">Building Chattogram's most respected bespoke furniture atelier step by step.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+          
+          <div class="timeline-item">
+            <div class="timeline-badge">2020</div>
+            <div class="timeline-content">
+              <h3>Founded by Abul Kalam Bhuiyan</h3>
+              <p>Established Heaven Furniture Mart with a core commitment to custom woodworking and tailored home interior crafting.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">2021</div>
+            <div class="timeline-content">
+              <h3>Agrabad Showroom Launch</h3>
+              <p>Opened our flagship physical interior studio on Agrabad Access Road (opposite RAK Ceramics), allowing clients to experience live wood & fabric swatches.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">2024–25</div>
+            <div class="timeline-content">
+              <h3>International Furniture Fair</h3>
+              <p>Showcased our signature bespoke sofa and teak dining collections at the International Furniture Fair, Chattogram to acclaim.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">2025</div>
+            <div class="timeline-content">
+              <h3>Chamber of Commerce Member</h3>
+              <p>Inducted as an official member of the Chamber of Commerce, solidifying our standing in Chattogram's commercial trade.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">2026</div>
+            <div class="timeline-content">
+              <h3>BFIOA Recognition</h3>
+              <p>Received nationwide industry recognition from BFIOA for excellence in custom furniture manufacturing and design innovation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWROOM & LOCATION SECTION -->
+    <section class="section showroom-section" id="showroom">
+      <div class="container">
+        <div class="showroom-grid">
+          <div class="showroom-info-col">
+            <span class="section-tag">VISIT US IN PERSON</span>
+            <h2 class="section-heading">Step Into Our Agrabad Studio</h2>
+            <p class="showroom-p">
+              Experience the weight of solid teak, test cushion firmness, inspect seam stitching, and sit down with our senior interior consultants over fresh coffee.
+            </p>
+
+            <div class="showroom-contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-icon">📍</span>
+                <div>
+                  <strong>Studio Address</strong>
+                  <p>Opposite of RAK Ceramics, Agrabad Access Road, Chattogram, Bangladesh</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-icon">📞</span>
+                <div>
+                  <strong>Direct Line & Hotline</strong>
+                  <p><a href="tel:+8801960481983" class="contact-link">+880 1960-481983</a></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-icon">✉️</span>
+                <div>
+                  <strong>Email Inquiries</strong>
+                  <p><a href="mailto:heavenfurnituremart@gmail.com" class="contact-link">heavenfurnituremart@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="detail-icon">⏰</span>
+                <div>
+                  <strong>Showroom Hours</strong>
+                  <p>Saturday – Thursday: 10:00 AM – 8:30 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="showroom-actions">
+              <a href="https://wa.me/8801960481983?text=Hi%20Heaven%20Furniture,%20I%20would%20like%20to%20visit%20your%20Agrabad%20showroom." target="_blank" class="btn-whatsapp-lg">
+                💬 Get Directions via WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="showroom-map-col">
+            <div class="map-card">
+              <div class="map-header">
+                <span>📍 Opposite RAK Ceramics, Agrabad Access Road</span>
+                <span class="map-badge">Open Today</span>
+              </div>
+              <div class="map-placeholder">
+                <!-- Authentic Heaven Furniture Showroom Showcase -->
+                <img src="assets/images/heaven_royal_blue_sofa.jpg" alt="Heaven Furniture Agrabad Showroom Display" class="map-bg-img">
+                <div class="map-overlay-box">
+                  <h3>Heaven Furniture Mart</h3>
+                  <p>Opposite of RAK Ceramics, Agrabad Access Road, Chattogram</p>
+                  <a href="https://maps.google.com/?q=Agrabad+Access+Road+Chattogram" target="_blank" rel="noopener" class="btn-map-directions">Open in Google Maps ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CONVERSION CTA BANNER -->
+    <section class="section final-cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <span class="cta-subtitle">READY TO TRANSFORM YOUR LIVING SPACE?</span>
+          <h2 class="cta-title">Let’s Design Something Extraordinary <span class="italic-serif text-gold">For Your Home.</span></h2>
+          <p class="cta-desc">
+            Book a free, zero-obligation consultation with our senior interior studio team today. We measure, design 3D concepts, and craft to your exact vision.
+          </p>
+          <div class="cta-buttons">
+            <button type="button" class="btn-gold-filled btn-lg" onclick="openConsultationModal()">
+              Book Free Consultation
+            </button>
+            <a href="https://wa.me/8801960481983?text=Hi%20Heaven%20Furniture%20Mart,%20I%20want%20to%20request%20a%20quote." target="_blank" class="btn-whatsapp-lg">
+              💬 Instant WhatsApp Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <div class="logo-mark">H</div>
+            <div class="logo-text-block">
+              <span class="logo-title light-text">HEAVEN</span>
+              <span class="logo-subtitle">FURNITURE MART</span>
+            </div>
+          </a>
+          <p class="footer-tagline">
+            Chattogram's premier studio for bespoke, handcrafted luxury furniture & interior styling. Designed. Crafted. Customized.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">Our Philosophy</a></li>
+            <li><a href="#bespoke">Bespoke Creation Process</a></li>
+            <li><a href="#collections">Furniture Collections</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#milestones">Company Milestones</a></li>
+            <li><a href="#showroom">Agrabad Showroom</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-categories">
+          <h4>Custom Categories</h4>
+          <ul>
+            <li><a href="#collections">Royal Gold & Damask Velvet Suites</a></li>
+            <li><a href="#collections">Heritage Teak Sofa Sets</a></li>
+            <li><a href="#collections">Majesty Emerald Velvet Beds</a></li>
+            <li><a href="#collections">Royal Gold & Marble Dining Sets</a></li>
+            <li><a href="#collections">Whole Home Interior Packages</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h4>Connect With Us</h4>
+          <p>Follow our latest showroom arrivals and interior design transformations:</p>
+          <div class="social-links-grid">
+            <a href="https://www.facebook.com/HeavenFurnitureMart" target="_blank" rel="noopener" class="social-btn">
+              Facebook ↗
+            </a>
+            <a href="https://www.instagram.com/heaven_furniture_ltd" target="_blank" rel="noopener" class="social-btn">
+              Instagram ↗
+            </a>
+            <a href="https://www.youtube.com/@HeavenFurnitureMart" target="_blank" rel="noopener" class="social-btn">
+              YouTube ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Heaven Furniture Mart. All rights reserved. Founded by Managing Director Abul Kalam Bhuiyan.</p>
+        <p class="footer-credits">Opposite RAK Ceramics, Agrabad Access Road, Chattogram • Phone: +880 1960-481983</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/8801960481983?text=Hi%20Heaven%20Furniture%20Mart,%20I'd%20like%20to%20discuss%20custom%20furniture." target="_blank" rel="noopener" class="floating-whatsapp" aria-label="Chat with Heaven Furniture Mart on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <span class="tooltip-text">Chat with Design Studio</span>
+  </a>
+
+  <!-- INTERACTIVE CONSULTATION MODAL -->
+  <div class="modal-backdrop" id="consultationModal" onclick="closeConsultationModalOnBackdrop(event)">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeConsultationModal()" aria-label="Close modal">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-tag">FREE DESIGN CONSULTATION</span>
+        <h2 class="modal-title">Request Your Bespoke Quote</h2>
+        <p class="modal-subtitle">Tell us about your space. Our interior studio consultants will get back to you within 2 hours.</p>
+      </div>
+
+      <form id="consultationForm" onsubmit="handleConsultationSubmit(event)">
+        <div class="form-group">
+          <label for="clientName">Full Name *</label>
+          <input type="text" id="clientName" required placeholder="e.g. Tanvir Ahmed">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientPhone">Phone / WhatsApp Number *</label>
+            <input type="tel" id="clientPhone" required placeholder="+880 1711-XXXXXX">
+          </div>
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="tanvir@example.com">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="furnitureCategory">Furniture / Room Category *</label>
+            <select id="furnitureCategory" required>
+              <option value="Living Room Furniture">Living Room (Sofa, Console, TV Unit)</option>
+              <option value="Bedroom Suite">Bedroom Suite (Bed, Wardrobe, Dressing Table)</option>
+              <option value="Dining Furniture">Dining Room Set & Cabinet</option>
+              <option value="Office & Study Workstation">Office & Study Workstation</option>
+              <option value="Whole Home Bespoke Interior">Whole Home Interior Package</option>
+              <option value="Custom Piece Request">Custom Piece Request</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="preferredMaterial">Preferred Timber / Finish</label>
+            <select id="preferredMaterial">
+              <option value="Seasoned Burmese Teak">Burmese Teak Wood</option>
+              <option value="Rich Mahogany">Rich Mahogany</option>
+              <option value="Italian Marble & Teak">Italian Marble & Teak</option>
+              <option value="Upholstered Velvet / Leather">Upholstered Velvet / Leather</option>
+              <option value="Unsure / Need Advice">Unsure (Need Designer Advice)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="projectDetails">Project Requirements / Wall Dimensions / Details</label>
+          <textarea id="projectDetails" rows="3" placeholder="Describe your room size, preferred color tones, or special customization needs..."></textarea>
+        </div>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn-gold-filled btn-full">Submit Request & Chat on WhatsApp</button>
+          <p class="form-privacy-note">🔒 We respect your privacy. No spam. You will be connected directly with our Agrabad studio consultants.</p>
+        </div>
+      </form>
+
+      <div class="modal-success-state" id="modalSuccessState">
+        <div class="success-icon">✓</div>
+        <h3>Consultation Request Received!</h3>
+        <p>Thank you. Connecting you to Heaven Furniture Mart studio team via WhatsApp...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
