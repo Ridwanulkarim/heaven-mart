@@ -168,6 +168,34 @@ function sendEstimateToWhatsApp() {
   window.open(`https://wa.me/8801960481983?text=${msg}`, '_blank');
 }
 
+/* 6. FAQ Accordion Controller */
+function toggleFAQ(button) {
+  const item = button.parentElement;
+  const isActive = item.classList.contains('active');
+  
+  const allItems = document.querySelectorAll('.faq-item');
+  allItems.forEach(i => i.classList.remove('active'));
+
+  if (!isActive) {
+    item.classList.add('active');
+  }
+}
+
+/* 7. Interactive Swatch Visualizer Controller */
+function selectSwatch(imgSrc, title, desc, element) {
+  const previewImg = document.getElementById('swatchPreviewImg');
+  const previewTitle = document.getElementById('swatchPreviewTitle');
+  const previewDesc = document.getElementById('swatchPreviewDesc');
+
+  if (previewImg) previewImg.src = imgSrc;
+  if (previewTitle) previewTitle.innerText = title;
+  if (previewDesc) previewDesc.innerText = desc;
+
+  const btns = document.querySelectorAll('.swatch-picker-btn');
+  btns.forEach(b => b.classList.remove('active'));
+  if (element) element.classList.add('active');
+}
+
 // ESC Key Listener to Close Modal
 document.addEventListener('keydown', function(event) {
   if (event.key === 'Escape') {
