@@ -5,6 +5,7 @@
 document.addEventListener('DOMContentLoaded', function() {
   console.log('Heaven Furniture Mart Luxury Studio Loaded.');
   initEstimator();
+  init3DTilt();
 });
 
 /* 1. Mobile Navigation Toggle */
@@ -194,6 +195,51 @@ function selectSwatch(imgSrc, title, desc, element) {
   const btns = document.querySelectorAll('.swatch-picker-btn');
   btns.forEach(b => b.classList.remove('active'));
   if (element) element.classList.add('active');
+}
+
+/* 8. Luxury 3D Tilt & Parallax Glass Depth Controller */
+function init3DTilt() {
+  const tiltElements = document.querySelectorAll('.product-card, .studio-image-card, .map-card, .testimonial-card');
+  
+  tiltElements.forEach(card => {
+    card.style.perspective = '1000px';
+    card.style.transformStyle = 'preserve-3d';
+    
+    card.addEventListener('mousemove', function(e) {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      
+      const rotateX = ((y - centerY) / centerY) * -8;
+      const rotateY = ((x - centerX) / centerX) * 8;
+      
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+      
+      const img = card.querySelector('img');
+      if (img) {
+        img.style.transform = `translateZ(20px) scale(1.04)`;
+      }
+    });
+    
+    card.addEventListener('mouseleave', function() {
+      card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+      card.style.transition = 'transform 0.5s ease';
+      
+      const img = card.querySelector('img');
+      if (img) {
+        img.style.transform = 'translateZ(0px) scale(1)';
+        img.style.transition = 'transform 0.5s ease';
+      }
+    });
+
+    card.addEventListener('mouseenter', function() {
+      card.style.transition = 'none';
+      const img = card.querySelector('img');
+      if (img) img.style.transition = 'none';
+    });
+  });
 }
 
 // ESC Key Listener to Close Modal
